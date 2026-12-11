@@ -131,7 +131,7 @@ function Index() {
 
           <div className="max-w-2xl">
             <p className="mb-4 text-xs font-semibold uppercase text-primary">Le mouvement, réinventé</p>
-            <h1 className="text-4xl font-semibold leading-[1.08] sm:text-6xl lg:text-7xl">Ici, on s'accorde<br /><span className="text-muted-foreground">et on roule ensemble.</span></h1>
+            <h1 className="text-4xl font-semibold leading-[1.08] sm:text-6xl lg:text-7xl">Ici, le client est roi.<br /><span className="text-muted-foreground">Il décide combien il paie!</span></h1>
           </div>
 
           <section aria-label="Activité en direct" className="glass-panel p-4 sm:p-5">
